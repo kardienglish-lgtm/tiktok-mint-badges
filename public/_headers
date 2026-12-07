@@ -1,0 +1,6 @@
+/api/badges
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=15
+
+/api/icon/*
+  Cache-Control: public, max-age=86400
